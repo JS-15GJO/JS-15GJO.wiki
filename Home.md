@@ -9,5 +9,5 @@
 
 |박지영|강경민|강예나|박지함|전선용|
 |------|---|---|---|---|
-|이미지|이미지|이미지|이미지|![](https://github.com/account)|
+|이미지|이미지|이미지|이미지|![](https://avatars.githubusercontent.com/u/125878245?s=400&u=d503d3fc4661599bdd1c807a61895959977dbaf2&v=4)|
 |리뷰 - themeEnroll, plusReview|방문 - visitRecord + (visitLike/keyword)|시작 + 로그인/회원가입|피드 - allReview + map|테마 - ThemePage + ReviewChoice|
