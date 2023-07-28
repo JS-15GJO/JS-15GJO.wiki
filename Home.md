@@ -1,1 +1,3 @@
-Welcome to the JS-15GJO wiki!
+Vanilla JS 프로젝트의 페이지에 방문하신걸 환영합니다😁😀
+
+프로젝트 과정을 기록하는 공간입니다!
